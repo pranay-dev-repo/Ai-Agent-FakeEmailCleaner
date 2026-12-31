@@ -1,0 +1,566 @@
+Indian Stock Market Report - 2026-12-31
+
+Coming Week Sector Outlook
+- Dominant Indian market themes in headlines: new, business, standard.
+- Nifty/Sensex direction is a key focus in current Indian market coverage.
+- Highest delivery % today: AGIIL at 100.0%, suggesting strong institutional accumulation.
+- Coverage is coming from 6 different Indian market news sources.
+
+Top Delivery % Stocks — Today (Highest to Lowest)
+
+Trade date: 31 Dec 2026
+
+ 1. AGIIL           100.0%   Close: ₹161.40   Delivery Qty: 45,729
+ 2. AVROIND         100.0%   Close: ₹5.51   Delivery Qty: 128,057
+ 3. COMSYN          100.0%   Close: ₹103.65   Delivery Qty: 13,220
+ 4. RATNAVEER       100.0%   Close: ₹216.80   Delivery Qty: 62,911
+ 5. SECURKLOUD      100.0%   Close: ₹11.11   Delivery Qty: 16,390
+ 6. BILVYAPAR       100.0%   Close: ₹3.76   Delivery Qty: 13,361
+ 7. HUBTOWN         100.0%   Close: ₹121.33   Delivery Qty: 938,262
+ 8. MAGNUM          100.0%   Close: ₹17.38   Delivery Qty: 121,905
+ 9. SUPERSPIN       100.0%   Close: ₹5.86   Delivery Qty: 21,613
+10. AUSOMENT         99.8%   Close: ₹126.00   Delivery Qty: 10,267
+11. BONLON           99.8%   Close: ₹29.00   Delivery Qty: 151,793
+12. STYLEBAAZA       99.8%   Close: ₹459.90   Delivery Qty: 60,384
+13. AKSHAR           99.7%   Close: ₹0.42   Delivery Qty: 288,292
+14. SKCIL            99.7%   Close: ₹69.81   Delivery Qty: 24,632
+15. KRIDHANINF       99.4%   Close: ₹1.76   Delivery Qty: 11,577
+16. BYKE             98.9%   Close: ₹24.29   Delivery Qty: 196,445
+17. VIPULLTD         98.7%   Close: ₹7.04   Delivery Qty: 277,015
+18. LTGILTCASE       98.6%   Close: ₹30.39   Delivery Qty: 71,527
+19. MOREIT           98.4%   Close: ₹10.02   Delivery Qty: 14,114
+20. CAPITALMKT       98.2%   Close: ₹40.35   Delivery Qty: 375,954
+21. DBSTOCKBRO       98.0%   Close: ₹31.80   Delivery Qty: 91,679
+22. HAVISHA          97.9%   Close: ₹1.12   Delivery Qty: 18,762
+23. BTML             97.8%   Close: ₹5.86   Delivery Qty: 285,246
+24. PSUBANK          97.6%   Close: ₹90.94   Delivery Qty: 2,380,964
+25. PRIMESECU        97.1%   Close: ₹286.90   Delivery Qty: 36,800
+26. USK              96.6%   Close: ₹16.02   Delivery Qty: 15,933
+27. MSCIINDIA        96.0%   Close: ₹30.96   Delivery Qty: 51,877
+28. RAJSREESUG       96.0%   Close: ₹26.33   Delivery Qty: 26,381
+29. ADDIND           95.8%   Close: ₹59.94   Delivery Qty: 53,459
+30. AEROPLANE        95.3%   Close: ₹192.16   Delivery Qty: 1,978,459
+31. DGCONTENT        95.1%   Close: ₹18.47   Delivery Qty: 27,805
+32. LYKALABS         95.0%   Close: ₹72.00   Delivery Qty: 11,048
+33. AIRAN            95.0%   Close: ₹11.40   Delivery Qty: 108,076
+34. VIVOBIOT         94.9%   Close: ₹14.19   Delivery Qty: 21,581
+35. VISHWARAJ        94.9%   Close: ₹3.74   Delivery Qty: 196,215
+36. PILITA           94.7%   Close: ₹6.65   Delivery Qty: 137,470
+37. HDFCBSE500       94.6%   Close: ₹37.92   Delivery Qty: 304,411
+38. MONARCH          94.3%   Close: ₹305.20   Delivery Qty: 185,654
+39. SETCO            94.2%   Close: ₹15.21   Delivery Qty: 692,336
+40. ACCURACY         94.1%   Close: ₹3.96   Delivery Qty: 26,222
+41. FOCUS            94.1%   Close: ₹52.38   Delivery Qty: 24,229
+42. DHRUV            94.1%   Close: ₹16.36   Delivery Qty: 72,207
+43. MADHUCON         93.8%   Close: ₹4.62   Delivery Qty: 53,139
+44. EIFFL            93.6%   Close: ₹211.44   Delivery Qty: 12,298
+45. CEMNTGROWW       93.3%   Close: ₹13.12   Delivery Qty: 921,729
+46. LEXUS            93.0%   Close: ₹6.46   Delivery Qty: 377,774
+47. CONCORDBIO       92.9%   Close: ₹546.50   Delivery Qty: 1,028,254
+48. SHYAMCENT        92.9%   Close: ₹4.46   Delivery Qty: 31,302
+49. SUMIT            92.7%   Close: ₹34.83   Delivery Qty: 35,280
+50. LANCORHOL        92.6%   Close: ₹29.79   Delivery Qty: 140,601
+51. GROWWLOVOL       92.6%   Close: ₹10.65   Delivery Qty: 11,366
+52. RUBFILA          92.5%   Close: ₹61.95   Delivery Qty: 17,029
+53. ENIL             92.3%   Close: ₹68.98   Delivery Qty: 27,598
+54. UCAL             92.2%   Close: ₹133.27   Delivery Qty: 9,357
+55. TOP20            91.5%   Close: ₹9.54   Delivery Qty: 9,621
+56. GAYAHWS          91.4%   Close: ₹1.51   Delivery Qty: 93,266
+57. ITADD            91.3%   Close: ₹34.05   Delivery Qty: 11,264
+58. NOIDATOLL        91.0%   Close: ₹3.16   Delivery Qty: 96,651
+59. KOKUYOCMLN       91.0%   Close: ₹68.41   Delivery Qty: 9,913
+60. CIFL             90.8%   Close: ₹16.11   Delivery Qty: 49,151
+61. TARACHAND        90.6%   Close: ₹44.87   Delivery Qty: 55,791
+62. GCSL             90.5%   Close: ₹455.65   Delivery Qty: 48,579
+63. ALMONDZ          90.5%   Close: ₹11.99   Delivery Qty: 887,009
+64. BANK10ADD        90.4%   Close: ₹19.08   Delivery Qty: 1,263,156
+65. QMSMEDI          90.2%   Close: ₹145.70   Delivery Qty: 53,295
+66. RADIOCITY        90.2%   Close: ₹5.64   Delivery Qty: 97,008
+67. ALPINETEX        90.0%   Close: ₹34.76   Delivery Qty: 23,499
+68. BOHRAIND         89.6%   Close: ₹10.09   Delivery Qty: 68,763
+69. TRANSCOR         89.5%   Close: ₹22.92   Delivery Qty: 13,331
+70. PSPPROJECT       89.5%   Close: ₹689.20   Delivery Qty: 191,550
+71. LOKESHMACH       89.4%   Close: ₹338.55   Delivery Qty: 207,337
+72. SPCENET          89.3%   Close: ₹3.20   Delivery Qty: 521,685
+73. KOTYARK          89.2%   Close: ₹29.78   Delivery Qty: 394,085
+74. NV20             89.1%   Close: ₹14.47   Delivery Qty: 63,824
+75. RAJMET           89.1%   Close: ₹2.40   Delivery Qty: 173,133
+76. GRADIENTE        89.0%   Close: ₹1.39   Delivery Qty: 1,282,401
+77. ANDREWYU         88.7%   Close: ₹21.02   Delivery Qty: 47,836
+78. DISHTV           88.7%   Close: ₹1.58   Delivery Qty: 1,546,483
+79. SWISSMLTRY       88.7%   Close: ₹10.98   Delivery Qty: 123,760
+80. FMNL             88.6%   Close: ₹6.91   Delivery Qty: 59,201
+81. ELGIRUBCO        88.5%   Close: ₹48.08   Delivery Qty: 30,805
+82. GENUSPAPER       88.2%   Close: ₹9.35   Delivery Qty: 19,746
+83. INTERNET         88.2%   Close: ₹15.13   Delivery Qty: 81,009
+84. ZENITHSTL        88.2%   Close: ₹4.59   Delivery Qty: 39,892
+85. PASHUPATI        88.0%   Close: ₹11.69   Delivery Qty: 153,168
+86. MODIS            87.7%   Close: ₹463.20   Delivery Qty: 30,036
+87. GROWWRLTY        87.7%   Close: ₹10.41   Delivery Qty: 640,573
+88. SURAJLTD         87.6%   Close: ₹178.63   Delivery Qty: 22,771
+89. RUDRA            87.5%   Close: ₹13.62   Delivery Qty: 13,680
+90. GROWWLIQID       87.2%   Close: ₹112.39   Delivery Qty: 208,783
+91. TEXINFRA         87.2%   Close: ₹122.95   Delivery Qty: 159,844
+92. GLOBALE          87.1%   Close: ₹10.44   Delivery Qty: 11,740
+93. SRTL             87.1%   Close: ₹37.56   Delivery Qty: 24,403
+94. SIL              87.0%   Close: ₹13.78   Delivery Qty: 11,035
+95. INDOAMIN         86.9%   Close: ₹105.60   Delivery Qty: 137,841
+96. MKEXIM           86.8%   Close: ₹40.18   Delivery Qty: 54,171
+97. MOALPHA50        86.8%   Close: ₹49.84   Delivery Qty: 15,477
+98. BROOKS           86.7%   Close: ₹61.41   Delivery Qty: 55,538
+99. SEIL             86.7%   Close: ₹159.98   Delivery Qty: 838,733
+100. VIRTUALG         86.7%   Close: ₹0.37   Delivery Qty: 206,537
+101. DMCC             86.6%   Close: ₹214.55   Delivery Qty: 50,194
+102. PARKHOSPS        86.6%   Close: ₹235.24   Delivery Qty: 561,788
+103. SUTLEJTEX        86.6%   Close: ₹29.99   Delivery Qty: 17,629
+104. MOTOUR           86.5%   Close: ₹82.63   Delivery Qty: 14,938
+105. GVPTECH          86.2%   Close: ₹5.09   Delivery Qty: 52,852
+106. NIRLON           86.0%   Close: ₹590.30   Delivery Qty: 51,069
+107. MADHAVIPL        85.9%   Close: ₹7.28   Delivery Qty: 132,795
+108. ANUHPHR          85.8%   Close: ₹76.20   Delivery Qty: 15,141
+109. DEVIT            85.5%   Close: ₹14.80   Delivery Qty: 17,707
+110. UMAEXPORTS       85.4%   Close: ₹21.73   Delivery Qty: 11,291
+111. CEINSYS          85.4%   Close: ₹571.95   Delivery Qty: 97,829
+112. JAYSREETEA       85.4%   Close: ₹72.01   Delivery Qty: 16,748
+113. WEL              85.3%   Close: ₹92.53   Delivery Qty: 48,086
+114. MONTECARLO       85.2%   Close: ₹445.45   Delivery Qty: 10,493
+115. NPST             85.1%   Close: ₹1734.50   Delivery Qty: 290,121
+116. TOYAMSL          85.0%   Close: ₹0.54   Delivery Qty: 118,710
+117. SPENCERS         84.7%   Close: ₹15.96   Delivery Qty: 120,755
+118. SURANASOL        84.7%   Close: ₹20.79   Delivery Qty: 20,605
+119. BECTORFOOD       84.6%   Close: ₹221.79   Delivery Qty: 627,924
+120. DELPHIFX         84.5%   Close: ₹5.62   Delivery Qty: 17,958
+121. GTPL             84.5%   Close: ₹51.58   Delivery Qty: 13,398
+122. SBGLP            84.5%   Close: ₹18.18   Delivery Qty: 14,950
+123. TIL              84.4%   Close: ₹199.42   Delivery Qty: 42,449
+124. BESTAGRO         84.2%   Close: ₹12.77   Delivery Qty: 228,544
+125. CCAVENUE         84.1%   Close: ₹108.72   Delivery Qty: 2,821,589
+126. CMSINFO          84.1%   Close: ₹207.76   Delivery Qty: 791,347
+127. DCM              83.9%   Close: ₹71.94   Delivery Qty: 8,741
+128. DRCSYSTEMS       83.9%   Close: ₹10.00   Delivery Qty: 12,031
+129. ENERGY           83.6%   Close: ₹36.17   Delivery Qty: 288,957
+130. GEEKAYWIRE       83.6%   Close: ₹24.37   Delivery Qty: 22,050
+131. MKPL             83.5%   Close: ₹3.67   Delivery Qty: 122,358
+132. MONEYBOXX        83.5%   Close: ₹32.63   Delivery Qty: 21,191
+133. EMULTIMQ         83.2%   Close: ₹39.88   Delivery Qty: 20,276
+134. ULTRAMAR         83.0%   Close: ₹362.00   Delivery Qty: 17,232
+135. SEKURITIND       82.8%   Close: ₹99.76   Delivery Qty: 24,092
+136. ADVANIHOTR       82.7%   Close: ₹44.33   Delivery Qty: 12,528
+137. RKDL             82.7%   Close: ₹16.68   Delivery Qty: 8,762
+138. BEDMUTHA         82.4%   Close: ₹94.34   Delivery Qty: 11,709
+139. EMAMIPAP         82.4%   Close: ₹108.51   Delivery Qty: 8,918
+140. BURNPUR          82.2%   Close: ₹8.48   Delivery Qty: 9,150
+141. VIVIDHA          82.2%   Close: ₹0.44   Delivery Qty: 93,853
+142. DYNPRO           82.1%   Close: ₹182.24   Delivery Qty: 42,576
+143. PVTBANK          82.0%   Close: ₹31.42   Delivery Qty: 10,841
+144. ABBOTINDIA       81.9%   Close: ₹27390.00   Delivery Qty: 22,838
+145. TEXMOPIPES       81.9%   Close: ₹39.80   Delivery Qty: 11,002
+146. BAIDFIN          81.8%   Close: ₹9.02   Delivery Qty: 60,149
+147. SAURASHCEM       81.7%   Close: ₹43.76   Delivery Qty: 13,847
+148. TRACXN           81.5%   Close: ₹22.08   Delivery Qty: 139,449
+149. UFBL             81.5%   Close: ₹514.15   Delivery Qty: 31,847
+150. KSR              81.3%   Close: ₹30.89   Delivery Qty: 10,719
+151. PRAKASH          81.2%   Close: ₹90.70   Delivery Qty: 1,215,879
+152. ICICIB22         81.2%   Close: ₹116.23   Delivery Qty: 235,331
+153. HAPPYFORGE       81.0%   Close: ₹1734.30   Delivery Qty: 363,017
+154. ISFT             80.9%   Close: ₹137.56   Delivery Qty: 11,503
+155. DOLATALGO        80.7%   Close: ₹61.08   Delivery Qty: 40,875
+156. HPAL             80.7%   Close: ₹27.62   Delivery Qty: 17,376
+157. DNAMEDIA         80.5%   Close: ₹2.06   Delivery Qty: 304,442
+158. MGEL             80.5%   Close: ₹20.20   Delivery Qty: 158,910
+159. FOODSIN          80.5%   Close: ₹43.99   Delivery Qty: 23,491
+160. RAMCOCEM         80.4%   Close: ₹681.85   Delivery Qty: 458,951
+161. RUCHINFRA        80.4%   Close: ₹4.33   Delivery Qty: 30,970
+162. BELDING          80.3%   Close: ₹768.90   Delivery Qty: 14,280
+163. BEARDSELL        80.0%   Close: ₹28.92   Delivery Qty: 12,043
+164. BIGBLOC          79.9%   Close: ₹34.25   Delivery Qty: 43,209
+165. MROTEK           79.9%   Close: ₹102.03   Delivery Qty: 28,747
+166. DUCON            79.8%   Close: ₹1.12   Delivery Qty: 524,923
+167. SINTERCOM        79.4%   Close: ₹69.52   Delivery Qty: 13,615
+168. ANUP             79.3%   Close: ₹1586.00   Delivery Qty: 24,218
+169. ASHIKAG          79.2%   Close: ₹371.80   Delivery Qty: 10,815
+170. HIRECT           79.1%   Close: ₹550.15   Delivery Qty: 121,272
+171. IVC              78.9%   Close: ₹7.59   Delivery Qty: 52,138
+172. KRITINUT         78.8%   Close: ₹59.87   Delivery Qty: 14,924
+173. RPPL             78.8%   Close: ₹17.72   Delivery Qty: 63,651
+174. HDFCMOMENT       78.8%   Close: ₹29.59   Delivery Qty: 193,180
+175. KCPSUGIND        78.5%   Close: ₹23.89   Delivery Qty: 21,862
+176. TFL              78.5%   Close: ₹10.32   Delivery Qty: 9,134
+177. ARIES            78.4%   Close: ₹431.00   Delivery Qty: 30,470
+178. ZEELEARN         78.2%   Close: ₹5.07   Delivery Qty: 239,057
+179. PAKKA            78.1%   Close: ₹69.78   Delivery Qty: 31,471
+180. RISHABH          78.0%   Close: ₹497.85   Delivery Qty: 60,684
+181. PRAVEG           78.0%   Close: ₹176.02   Delivery Qty: 17,043
+182. SONAMLTD         78.0%   Close: ₹62.85   Delivery Qty: 135,734
+183. AJOONI           77.9%   Close: ₹2.78   Delivery Qty: 66,837
+184. CSLFINANCE       77.8%   Close: ₹210.04   Delivery Qty: 7,832
+185. SBIEQLWT50       77.8%   Close: ₹33.98   Delivery Qty: 9,915
+186. HMVL             77.7%   Close: ₹98.71   Delivery Qty: 11,949
+187. KUANTUM          77.7%   Close: ₹61.98   Delivery Qty: 20,462
+188. ANTGRAPHIC       77.6%   Close: ₹0.60   Delivery Qty: 125,920
+189. ADVIKCA          77.5%   Close: ₹0.79   Delivery Qty: 179,049
+190. MUKKA            77.5%   Close: ₹23.24   Delivery Qty: 155,200
+191. SHREDIGCEM       77.5%   Close: ₹49.72   Delivery Qty: 30,409
+192. HCG              77.5%   Close: ₹628.40   Delivery Qty: 323,022
+193. PRAXIS           77.5%   Close: ₹3.65   Delivery Qty: 33,915
+194. PPL              77.5%   Close: ₹185.38   Delivery Qty: 10,394
+195. BHANDARI         77.4%   Close: ₹2.34   Delivery Qty: 154,658
+196. CORDELIA         77.3%   Close: ₹84.95   Delivery Qty: 1,264,836
+197. TIPSFILMS        77.2%   Close: ₹368.60   Delivery Qty: 9,448
+198. WSI              77.2%   Close: ₹66.05   Delivery Qty: 27,655
+199. KRITI            77.0%   Close: ₹51.81   Delivery Qty: 28,052
+200. ISHANCH          76.9%   Close: ₹33.23   Delivery Qty: 22,195
+201. MAFATIND         76.9%   Close: ₹107.26   Delivery Qty: 10,118
+202. SUVIDHAA         76.9%   Close: ₹1.06   Delivery Qty: 42,544
+203. RPSGVENT         76.7%   Close: ₹824.05   Delivery Qty: 15,811
+204. ABINFRA          76.6%   Close: ₹10.88   Delivery Qty: 136,795
+205. SINDHUTRAD       76.6%   Close: ₹17.41   Delivery Qty: 76,691
+206. BRNL             76.6%   Close: ₹12.35   Delivery Qty: 12,535
+207. HTMEDIA          76.5%   Close: ₹23.90   Delivery Qty: 30,073
+208. KAMATHOTEL       76.4%   Close: ₹199.09   Delivery Qty: 25,121
+209. AGARIND          76.4%   Close: ₹370.70   Delivery Qty: 20,346
+210. KNAGRI           76.3%   Close: ₹227.83   Delivery Qty: 7,757
+211. JPL              76.3%   Close: ₹1359.50   Delivery Qty: 1,601,969
+212. MAXIND           76.3%   Close: ₹135.15   Delivery Qty: 29,691
+213. VARMORA          76.3%   Close: ₹131.79   Delivery Qty: 683,791
+214. AKI              76.3%   Close: ₹4.81   Delivery Qty: 247,239
+215. EIDPARRY         76.3%   Close: ₹607.45   Delivery Qty: 317,578
+216. DIAMONDYD        76.2%   Close: ₹1166.10   Delivery Qty: 162,932
+217. PRITIKAUTO       76.2%   Close: ₹13.11   Delivery Qty: 35,956
+218. KOTARISUG        76.2%   Close: ₹19.83   Delivery Qty: 19,314
+219. PEARLPOLY        76.2%   Close: ₹14.69   Delivery Qty: 8,101
+220. STERTOOLS        76.1%   Close: ₹184.89   Delivery Qty: 11,722
+221. WESTLIFE         76.1%   Close: ₹594.35   Delivery Qty: 188,591
+222. YATRA            76.0%   Close: ₹102.11   Delivery Qty: 376,548
+223. RSSOFTWARE       76.0%   Close: ₹30.00   Delivery Qty: 12,140
+224. EXXARO           75.8%   Close: ₹5.11   Delivery Qty: 97,034
+225. ASHIMASYN        75.8%   Close: ₹10.79   Delivery Qty: 61,194
+226. MOHITE           75.8%   Close: ₹2.37   Delivery Qty: 43,759
+227. KAMAHOLD         75.7%   Close: ₹2342.20   Delivery Qty: 37,330
+228. MOKSH            75.6%   Close: ₹7.72   Delivery Qty: 17,852
+229. MUNJALSHOW       75.5%   Close: ₹115.10   Delivery Qty: 10,220
+230. OSWALGREEN       75.5%   Close: ₹15.09   Delivery Qty: 50,985
+231. BLIL             75.4%   Close: ₹63.53   Delivery Qty: 18,995
+232. KESORAMIND       75.3%   Close: ₹11.01   Delivery Qty: 987,307
+233. MOENERGY         75.3%   Close: ₹36.13   Delivery Qty: 26,564
+234. INDORAMA         75.3%   Close: ₹75.49   Delivery Qty: 227,745
+235. VGUARD           75.2%   Close: ₹277.15   Delivery Qty: 949,531
+236. SUPERHOUSE       75.2%   Close: ₹144.96   Delivery Qty: 52,300
+237. NECLIFE          75.2%   Close: ₹7.96   Delivery Qty: 63,205
+238. GROWWEV          75.1%   Close: ₹32.06   Delivery Qty: 159,114
+239. TURTLEMINT       75.1%   Close: ₹52.61   Delivery Qty: 1,817,154
+240. GENCON           75.0%   Close: ₹12.39   Delivery Qty: 175,150
+241. AUTOIND          75.0%   Close: ₹67.00   Delivery Qty: 35,191
+242. PRICOLLTD        75.0%   Close: ₹570.00   Delivery Qty: 480,707
+243. RANASUG          75.0%   Close: ₹11.85   Delivery Qty: 166,737
+244. BRIGHOTEL        75.0%   Close: ₹49.91   Delivery Qty: 84,299
+245. LINC             74.9%   Close: ₹82.47   Delivery Qty: 10,903
+246. KAMDHENU         74.8%   Close: ₹35.51   Delivery Qty: 534,756
+247. DSFCL            74.7%   Close: ₹19.48   Delivery Qty: 23,592
+248. INVENTURE        74.7%   Close: ₹0.89   Delivery Qty: 819,561
+249. TRIGYN           74.6%   Close: ₹61.99   Delivery Qty: 12,259
+250. ALANKIT          74.5%   Close: ₹7.06   Delivery Qty: 45,453
+251. TREJHARA         74.3%   Close: ₹105.64   Delivery Qty: 8,189
+252. ASMS             74.2%   Close: ₹4.66   Delivery Qty: 311,243
+253. MANGALAM         74.2%   Close: ₹23.95   Delivery Qty: 8,314
+254. FOSECOIND        74.1%   Close: ₹6000.50   Delivery Qty: 8,856
+255. PAVNAIND         74.1%   Close: ₹9.45   Delivery Qty: 21,279
+256. BALAJEE          73.9%   Close: ₹19.06   Delivery Qty: 9,000
+257. SHAH             73.9%   Close: ₹2.18   Delivery Qty: 149,740
+258. HNDFDS           73.9%   Close: ₹561.15   Delivery Qty: 76,760
+259. SPMLINFRA        73.8%   Close: ₹136.76   Delivery Qty: 114,575
+260. INDOUS           73.6%   Close: ₹57.12   Delivery Qty: 16,901
+261. RELTD            73.5%   Close: ₹130.80   Delivery Qty: 31,882
+262. SUNDARAM         73.5%   Close: ₹0.99   Delivery Qty: 119,620
+263. DJML             73.5%   Close: ₹68.24   Delivery Qty: 44,957
+264. OSWALAGRO        73.5%   Close: ₹29.12   Delivery Qty: 30,318
+265. DANGEE           73.5%   Close: ₹2.52   Delivery Qty: 24,871
+266. MINALIND         73.4%   Close: ₹3.36   Delivery Qty: 13,660
+267. GEMAROMA         73.3%   Close: ₹110.18   Delivery Qty: 32,009
+268. BFSI             73.3%   Close: ₹29.33   Delivery Qty: 73,984
+269. AHLADA           73.0%   Close: ₹39.08   Delivery Qty: 10,450
+270. CENTEXT          73.0%   Close: ₹14.90   Delivery Qty: 54,765
+271. VALUE            73.0%   Close: ₹15.27   Delivery Qty: 9,392
+272. ONIXSOLAR        73.0%   Close: ₹313.80   Delivery Qty: 48,849
+273. IGCL             72.9%   Close: ₹53.48   Delivery Qty: 31,610
+274. SPECTRUM         72.7%   Close: ₹3907.30   Delivery Qty: 8,579
+275. AVONMORE         72.6%   Close: ₹6.85   Delivery Qty: 740,237
+276. HDFCMID150       72.6%   Close: ₹22.56   Delivery Qty: 225,564
+277. MID150           72.5%   Close: ₹22.66   Delivery Qty: 33,042
+278. THEMISMED        72.5%   Close: ₹78.04   Delivery Qty: 10,698
+279. HEALTHX          72.5%   Close: ₹285.20   Delivery Qty: 15,083
+280. IRIS             72.4%   Close: ₹198.92   Delivery Qty: 9,334
+281. DHARMAJ          72.4%   Close: ₹270.45   Delivery Qty: 16,204
+282. LANCER           72.4%   Close: ₹9.97   Delivery Qty: 85,531
+283. ACI              72.3%   Close: ₹548.10   Delivery Qty: 776,947
+284. TNPL             72.3%   Close: ₹132.38   Delivery Qty: 48,778
+285. BCONCEPTS        72.2%   Close: ₹88.52   Delivery Qty: 14,002
+286. SADBHIN          72.2%   Close: ₹2.49   Delivery Qty: 45,181
+287. MWL              72.2%   Close: ₹39.16   Delivery Qty: 962,518
+288. PRAENG           72.1%   Close: ₹14.87   Delivery Qty: 24,425
+289. DHATRE           72.0%   Close: ₹3.00   Delivery Qty: 57,290
+290. PVSL             72.0%   Close: ₹82.67   Delivery Qty: 16,885
+291. FUSIONCX         71.9%   Close: ₹287.65   Delivery Qty: 117,927
+292. VINEETLAB        71.8%   Close: ₹37.26   Delivery Qty: 27,229
+293. AARTECH          71.8%   Close: ₹43.31   Delivery Qty: 9,372
+294. MEDANTA          71.8%   Close: ₹1600.40   Delivery Qty: 225,903
+295. SCILAL           71.7%   Close: ₹32.99   Delivery Qty: 147,407
+296. DEEP             71.7%   Close: ₹34.15   Delivery Qty: 13,835
+297. ANNAPURNA        71.6%   Close: ₹79.68   Delivery Qty: 29,312
+298. MIDSMALL         71.6%   Close: ₹50.80   Delivery Qty: 99,404
+299. ESSENTIA         71.5%   Close: ₹0.74   Delivery Qty: 1,016,070
+300. GROWWCAPM        71.5%   Close: ₹12.84   Delivery Qty: 446,915
+301. VALIANTLAB       71.4%   Close: ₹73.23   Delivery Qty: 13,707
+302. GROWWNXT50       71.4%   Close: ₹72.15   Delivery Qty: 8,524
+303. CCCL             71.3%   Close: ₹9.02   Delivery Qty: 196,728
+304. SINGERIND        71.2%   Close: ₹73.88   Delivery Qty: 66,382
+305. NAVNETEDUL       71.2%   Close: ₹125.03   Delivery Qty: 112,532
+306. AARNAV           71.2%   Close: ₹38.42   Delivery Qty: 45,202
+307. RATEGAIN         71.2%   Close: ₹473.00   Delivery Qty: 196,351
+308. TVTODAY          71.1%   Close: ₹88.48   Delivery Qty: 35,447
+309. DBEIL            71.0%   Close: ₹4.56   Delivery Qty: 236,928
+310. NRL              71.0%   Close: ₹211.13   Delivery Qty: 297,402
+311. GRINDWELL        71.0%   Close: ₹1689.40   Delivery Qty: 42,299
+312. SATIA            70.9%   Close: ₹57.26   Delivery Qty: 32,187
+313. PONNIERODE       70.9%   Close: ₹308.35   Delivery Qty: 9,510
+314. PRABHA           70.8%   Close: ₹161.16   Delivery Qty: 35,243
+315. VISHAL           70.8%   Close: ₹13.28   Delivery Qty: 58,896
+316. GPTINFRA         70.6%   Close: ₹109.45   Delivery Qty: 51,389
+317. ANDHRAPAP        70.5%   Close: ₹60.40   Delivery Qty: 17,772
+318. VAKRANGEE        70.5%   Close: ₹4.51   Delivery Qty: 616,246
+319. CORALFINAC       70.4%   Close: ₹24.97   Delivery Qty: 7,305
+320. GREENLAM         70.3%   Close: ₹231.17   Delivery Qty: 16,502
+321. DIGISPICE        70.3%   Close: ₹15.07   Delivery Qty: 32,076
+322. SAGCEM           70.3%   Close: ₹133.32   Delivery Qty: 18,617
+323. NAHARSPING       70.2%   Close: ₹254.75   Delivery Qty: 8,626
+324. PFS              70.2%   Close: ₹22.20   Delivery Qty: 114,265
+325. SRHHYPOLTD       70.1%   Close: ₹464.35   Delivery Qty: 8,839
+326. GATECHDVR        70.1%   Close: ₹0.40   Delivery Qty: 233,059
+327. VINNY            70.1%   Close: ₹1.00   Delivery Qty: 304,296
+328. MOVALUE          69.9%   Close: ₹109.43   Delivery Qty: 26,540
+329. LOTUSEYE         69.9%   Close: ₹78.11   Delivery Qty: 23,295
+330. SEAMECLTD        69.9%   Close: ₹1367.00   Delivery Qty: 9,535
+331. INSURADD         69.8%   Close: ₹14.95   Delivery Qty: 89,113
+332. WELENT           69.8%   Close: ₹631.55   Delivery Qty: 61,499
+333. BLACKROSE        69.8%   Close: ₹98.35   Delivery Qty: 10,633
+334. TTL              69.7%   Close: ₹6.37   Delivery Qty: 16,274
+335. UFO              69.4%   Close: ₹55.81   Delivery Qty: 13,981
+336. RUSTOMJEE        69.4%   Close: ₹413.65   Delivery Qty: 8,847
+337. INDOTHAI         69.3%   Close: ₹19.85   Delivery Qty: 251,605
+338. 3IINFOLTD        69.3%   Close: ₹15.56   Delivery Qty: 67,812
+339. KRISHNAGVK       69.2%   Close: ₹293.95   Delivery Qty: 83,611
+340. SHIVAMAUTO       69.2%   Close: ₹10.71   Delivery Qty: 43,752
+341. KOTHARIPET       69.2%   Close: ₹102.86   Delivery Qty: 13,128
+342. MMP              69.1%   Close: ₹423.95   Delivery Qty: 9,536
+343. SUKHJITS         69.0%   Close: ₹148.23   Delivery Qty: 14,135
+344. WEWORK           69.0%   Close: ₹637.25   Delivery Qty: 151,173
+345. GANGAFORGE       69.0%   Close: ₹1.03   Delivery Qty: 293,594
+346. ODIGMA           69.0%   Close: ₹16.13   Delivery Qty: 22,829
+347. TOLINS           68.9%   Close: ₹74.60   Delivery Qty: 15,710
+348. WHEELS           68.8%   Close: ₹1995.90   Delivery Qty: 43,425
+349. MANAKSTEEL       68.8%   Close: ₹145.76   Delivery Qty: 28,625
+350. ICRA             68.8%   Close: ₹4328.90   Delivery Qty: 14,895
+351. MOMIDMTM         68.7%   Close: ₹62.52   Delivery Qty: 23,253
+352. SMALLCAP         68.7%   Close: ₹47.36   Delivery Qty: 1,056,580
+353. MILKYMIST        68.7%   Close: ₹324.15   Delivery Qty: 935,061
+354. VISHNU           68.6%   Close: ₹521.15   Delivery Qty: 29,268
+355. SETL             68.6%   Close: ₹502.95   Delivery Qty: 330,950
+356. COLPAL           68.5%   Close: ₹1595.80   Delivery Qty: 127,332
+357. DREAMFOLKS       68.3%   Close: ₹49.53   Delivery Qty: 129,741
+358. MAITHANALL       68.2%   Close: ₹785.05   Delivery Qty: 11,201
+359. JTEKTINDIA       68.2%   Close: ₹109.90   Delivery Qty: 18,468
+360. ENTERO           68.2%   Close: ₹1669.90   Delivery Qty: 36,036
+361. YUKEN            68.1%   Close: ₹1064.90   Delivery Qty: 9,197
+362. GICHSGFIN        68.1%   Close: ₹118.84   Delivery Qty: 32,277
+363. OILCOUNTUB       68.1%   Close: ₹57.93   Delivery Qty: 18,850
+364. ORIENTBELL       68.1%   Close: ₹320.35   Delivery Qty: 17,975
+365. IIRM             68.1%   Close: ₹100.80   Delivery Qty: 225,330
+366. INDOWIND         68.0%   Close: ₹8.39   Delivery Qty: 173,553
+367. PTL              67.9%   Close: ₹38.20   Delivery Qty: 12,491
+368. ALLDIGI          67.9%   Close: ₹793.55   Delivery Qty: 8,208
+369. ONMOBILE         67.8%   Close: ₹46.43   Delivery Qty: 29,882
+370. HEALTHCARE       67.8%   Close: ₹24.68   Delivery Qty: 14,781
+371. MAHESHWARI       67.8%   Close: ₹75.31   Delivery Qty: 14,755
+372. BAGFILMS         67.8%   Close: ₹3.62   Delivery Qty: 18,716
+373. FIBERWEB         67.8%   Close: ₹24.68   Delivery Qty: 14,946
+374. CASTROLIND       67.7%   Close: ₹191.18   Delivery Qty: 837,421
+375. PENINLAND        67.7%   Close: ₹13.69   Delivery Qty: 62,952
+376. PREMIERPOL       67.6%   Close: ₹70.14   Delivery Qty: 21,579
+377. EXCELSOFT        67.5%   Close: ₹67.36   Delivery Qty: 125,914
+378. DCMSIL           67.4%   Close: ₹48.03   Delivery Qty: 21,925
+379. VALUEAXIS        67.4%   Close: ₹31.09   Delivery Qty: 14,513
+380. VERTOZ           67.4%   Close: ₹31.12   Delivery Qty: 35,205
+381. SHYAMMETL        67.3%   Close: ₹1243.60   Delivery Qty: 145,538
+382. VIRINCHI         67.3%   Close: ₹11.31   Delivery Qty: 19,024
+383. MENNPIS          67.3%   Close: ₹72.54   Delivery Qty: 14,698
+384. SSDL             67.2%   Close: ₹58.42   Delivery Qty: 9,142
+385. INDIANHUME       67.1%   Close: ₹292.85   Delivery Qty: 8,868
+386. GOCLCORP         67.1%   Close: ₹294.25   Delivery Qty: 11,098
+387. ABSL10BANK       67.1%   Close: ₹189.32   Delivery Qty: 29,835
+388. LATTEYS          67.1%   Close: ₹13.48   Delivery Qty: 27,274
+389. WATERBASE        67.0%   Close: ₹39.99   Delivery Qty: 7,909
+390. SHANTI           67.0%   Close: ₹5.37   Delivery Qty: 27,071
+391. KHADIM           67.0%   Close: ₹135.96   Delivery Qty: 10,403
+392. NARMADA          66.9%   Close: ₹6.17   Delivery Qty: 195,638
+393. TGVSL            66.9%   Close: ₹108.04   Delivery Qty: 44,649
+394. UNIDT            66.9%   Close: ₹143.95   Delivery Qty: 7,550
+395. AFIL             66.9%   Close: ₹5.85   Delivery Qty: 5,045,263
+396. LIKHITHA         66.9%   Close: ₹173.05   Delivery Qty: 31,202
+397. TIPSMUSIC        66.8%   Close: ₹755.95   Delivery Qty: 167,211
+398. AAREYDRUGS       66.8%   Close: ₹115.59   Delivery Qty: 113,573
+399. PUNJABCHEM       66.7%   Close: ₹744.00   Delivery Qty: 6,868
+400. MOMENTUM         66.7%   Close: ₹29.74   Delivery Qty: 17,448
+401. NILAINFRA        66.7%   Close: ₹6.16   Delivery Qty: 119,139
+402. KHAICHEM         66.6%   Close: ₹43.29   Delivery Qty: 12,007
+403. TCC              66.6%   Close: ₹42.03   Delivery Qty: 675,287
+404. ABSLPSE          66.6%   Close: ₹9.83   Delivery Qty: 43,582
+405. NCC              66.6%   Close: ₹106.28   Delivery Qty: 4,264,907
+406. EXPLEOSOL        66.5%   Close: ₹761.75   Delivery Qty: 8,255
+407. VIPCLOTHNG       66.5%   Close: ₹14.60   Delivery Qty: 30,891
+408. GLOTTIS          66.5%   Close: ₹46.98   Delivery Qty: 14,411
+409. RMC              66.5%   Close: ₹157.52   Delivery Qty: 10,467
+410. SIKKO            66.5%   Close: ₹6.12   Delivery Qty: 213,839
+411. PLASTIBLEN       66.5%   Close: ₹159.01   Delivery Qty: 8,554
+412. INDBANK          66.4%   Close: ₹24.64   Delivery Qty: 34,561
+413. AZADIND          66.3%   Close: ₹14.06   Delivery Qty: 18,322
+414. LORDSCHLO        66.3%   Close: ₹118.57   Delivery Qty: 10,678
+415. COASTCORP        66.2%   Close: ₹31.67   Delivery Qty: 26,132
+416. RADIANTCMS       66.2%   Close: ₹28.77   Delivery Qty: 50,849
+417. CMLL             66.2%   Close: ₹530.70   Delivery Qty: 59,547
+418. ONESOURCE        66.2%   Close: ₹1378.20   Delivery Qty: 201,150
+419. SARLAPOLY        66.2%   Close: ₹85.32   Delivery Qty: 21,737
+420. CARERATING       66.2%   Close: ₹1631.40   Delivery Qty: 14,796
+421. SURAJEST         66.2%   Close: ₹162.84   Delivery Qty: 16,130
+422. IRISDOREME       66.1%   Close: ₹52.16   Delivery Qty: 293,690
+423. INDIGOPNTS       66.1%   Close: ₹1070.15   Delivery Qty: 22,049
+424. HLVLTD           66.0%   Close: ₹5.11   Delivery Qty: 128,631
+425. WHIRLPOOL        66.0%   Close: ₹749.90   Delivery Qty: 139,892
+426. MAHEPC           66.0%   Close: ₹87.51   Delivery Qty: 36,275
+427. SHIVACEM         66.0%   Close: ₹12.49   Delivery Qty: 45,911
+428. WAAREEINDO       66.0%   Close: ₹152.15   Delivery Qty: 53,391
+429. TCIEXG           65.9%   Close: ₹320.70   Delivery Qty: 25,657
+430. SUPTANERY        65.9%   Close: ₹8.30   Delivery Qty: 104,459
+431. GLOBE            65.9%   Close: ₹1.77   Delivery Qty: 149,483
+432. USHAMART         65.9%   Close: ₹429.90   Delivery Qty: 169,296
+433. SMALLADD         65.8%   Close: ₹17.76   Delivery Qty: 8,893
+434. ANTHEM           65.8%   Close: ₹1063.50   Delivery Qty: 354,188
+435. AADHARHFC        65.6%   Close: ₹397.40   Delivery Qty: 84,511
+436. GROWWNET         65.6%   Close: ₹11.23   Delivery Qty: 196,224
+437. MANCREDIT        65.5%   Close: ₹263.80   Delivery Qty: 48,527
+438. LOWVOL1          65.4%   Close: ₹21.46   Delivery Qty: 25,096
+439. PRIMO            65.4%   Close: ₹16.44   Delivery Qty: 41,473
+440. MPHASIS          65.4%   Close: ₹2279.50   Delivery Qty: 451,694
+441. HERANBA          65.3%   Close: ₹120.61   Delivery Qty: 12,879
+442. MODISONLTD       65.3%   Close: ₹269.45   Delivery Qty: 26,395
+443. INDOSTAR         65.2%   Close: ₹174.26   Delivery Qty: 21,843
+444. HCL-INSYS        65.0%   Close: ₹9.65   Delivery Qty: 57,389
+445. UNIPARTS         65.0%   Close: ₹629.15   Delivery Qty: 21,767
+446. MAFANG           65.0%   Close: ₹218.63   Delivery Qty: 189,631
+447. NAVKARCORP       65.0%   Close: ₹76.32   Delivery Qty: 140,556
+448. PARASPETRO       64.9%   Close: ₹1.79   Delivery Qty: 68,967
+449. UTLSOLAR         64.9%   Close: ₹257.30   Delivery Qty: 423,181
+450. RSWM             64.9%   Close: ₹189.27   Delivery Qty: 26,606
+451. BHARTIARTL       64.8%   Close: ₹1962.00   Delivery Qty: 1,855,612
+452. BFINVEST         64.8%   Close: ₹409.50   Delivery Qty: 7,655
+453. MULTICAP         64.8%   Close: ₹16.76   Delivery Qty: 66,278
+454. AJANTPHARM       64.8%   Close: ₹3324.60   Delivery Qty: 67,100
+455. MGL              64.7%   Close: ₹1109.60   Delivery Qty: 58,507
+456. ELITECON         64.7%   Close: ₹3.73   Delivery Qty: 1,872,475
+457. ORIENTCER        64.7%   Close: ₹33.01   Delivery Qty: 11,529
+458. PATINTLOG        64.7%   Close: ₹10.16   Delivery Qty: 30,407
+459. VARDMNPOLY       64.6%   Close: ₹3.90   Delivery Qty: 199,734
+460. SURANAT&P        64.6%   Close: ₹12.90   Delivery Qty: 34,613
+461. MSPL             64.6%   Close: ₹27.28   Delivery Qty: 248,787
+462. NCLIND           64.6%   Close: ₹153.34   Delivery Qty: 8,849
+463. RTNINDIA         64.6%   Close: ₹22.16   Delivery Qty: 614,297
+464. MOGROWTH         64.6%   Close: ₹9.84   Delivery Qty: 69,498
+465. INFY             64.5%   Close: ₹1086.40   Delivery Qty: 4,413,227
+466. DODLA            64.5%   Close: ₹1098.60   Delivery Qty: 37,135
+467. INFOMEDIA        64.5%   Close: ₹4.31   Delivery Qty: 83,746
+468. GHCL             64.4%   Close: ₹440.50   Delivery Qty: 72,865
+469. EMAMILTD         64.4%   Close: ₹436.80   Delivery Qty: 898,762
+470. OSWALSEEDS       64.3%   Close: ₹9.70   Delivery Qty: 23,963
+471. BIRLAPREC        64.3%   Close: ₹60.45   Delivery Qty: 142,778
+472. LAOPALA          64.3%   Close: ₹145.48   Delivery Qty: 20,811
+473. SBIMIDMOM        64.3%   Close: ₹61.65   Delivery Qty: 30,401
+474. SHRIRAMPPS       64.3%   Close: ₹62.21   Delivery Qty: 86,415
+475. RAINBOW          64.1%   Close: ₹1305.40   Delivery Qty: 99,017
+476. TOTAL            64.1%   Close: ₹86.04   Delivery Qty: 7,050
+477. HDFCNIF100       64.1%   Close: ₹27.03   Delivery Qty: 16,057
+478. BIRLAMONEY       64.0%   Close: ₹103.98   Delivery Qty: 14,838
+479. INDUSTOWER       64.0%   Close: ₹358.10   Delivery Qty: 2,193,349
+480. HEMIPROP         64.0%   Close: ₹101.77   Delivery Qty: 99,825
+481. TATACOMM         63.9%   Close: ₹1661.90   Delivery Qty: 168,405
+482. TNPETRO          63.9%   Close: ₹95.37   Delivery Qty: 73,704
+483. CCL              63.9%   Close: ₹921.90   Delivery Qty: 101,068
+484. INDIGO           63.8%   Close: ₹5385.00   Delivery Qty: 276,998
+485. NAVKARURB        63.8%   Close: ₹0.59   Delivery Qty: 4,857,023
+486. UMESLTD          63.8%   Close: ₹4.02   Delivery Qty: 33,470
+487. WPIL             63.8%   Close: ₹332.65   Delivery Qty: 22,510
+488. PFIZER           63.8%   Close: ₹3579.60   Delivery Qty: 9,965
+489. KRONOX           63.7%   Close: ₹172.50   Delivery Qty: 8,751
+490. LCL              63.7%   Close: ₹461.65   Delivery Qty: 30,312
+491. EASTWEST         63.7%   Close: ₹2.03   Delivery Qty: 31,137
+492. GULPOLY          63.6%   Close: ₹132.36   Delivery Qty: 34,946
+493. IGLSPIRITS       63.5%   Close: ₹582.25   Delivery Qty: 18,033
+494. KOTAKBANK        63.5%   Close: ₹521.70   Delivery Qty: 9,661,454
+495. NUCLEUS          63.5%   Close: ₹622.70   Delivery Qty: 11,499
+496. GRMOVER          63.4%   Close: ₹77.23   Delivery Qty: 862,161
+497. ISGEC            63.3%   Close: ₹1019.80   Delivery Qty: 20,482
+498. TEAMLEASE        63.3%   Close: ₹907.50   Delivery Qty: 15,489
+499. VETO             63.3%   Close: ₹114.99   Delivery Qty: 6,726
+500. BALMLAWRIE       63.2%   Close: ₹157.27   Delivery Qty: 44,339
+
+Indian Market Headlines
+
+1. Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day? - NDTV Profit
+   Source: NDTV Profit
+   Summary: Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day? NDTV Profit
+   Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDNRLXkwU3A0QlNIdS1FWTFRQnBpaFV2emtzb0E2U0lvOWlRb2xSS0NzXzJrVFd3Um9jRUx5dS1jMkRwSjBOVmF2LUFzWFNSdkJIZklIVHZMaXNqcjFwaUFzSnQxYVRjaEJrS2Q3SVVjdU95d19PUkRSS3F6VDRuZ0xHMkJzb0RPWGFyM3piQlF0MnlCNGxxbEx1V2NLNFBNQW10SlFvQVBCVFgwSWFfMmRFY1lRbXlNYU13YWV1OULSAcgBQVVfeXFMUDQtNi1fNkpoUlZyYU5iQTBkM0ZzLVRWVmdNcHl0S25CM1ZCLXpNU1c3VXpkWEEtTjEzaXprWGt6b3Yya0hQS24ta1BDVVkxLWhRSzg5Z2x1ZHpFWG5XMGJWaVhBM1ZkV1g5TWJ2Mnl0SnBRQmNVVm9HXzVUYlZFZHZJZWV5T3pHRTFQR3hHWE5sXzQ3eWNuN1oxclZKR08zcTVNRURWaGk4TkZ5RWZzaE5mRUtISGttS1otM2RyVDFtYVhBM0xOQmU?oc=5
+
+2. Market outlook 2027: Can cheaper oil, easing yields revive Indian equities? - Business Standard
+   Source: Business Standard
+   Summary: Market outlook 2027: Can cheaper oil, easing yields revive Indian equities? Business Standard
+   Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWRYOGZzd0o1NW9hNzlYc0R1bWowMHI5alRicUJTRzJfeUdrcVRnQjBOV3NJS2k3VVlZSG1RcXF1ZXotQXdaSDE2aDhseURuNHVXSWNnbldYRjFWbkFUQThPMWFJc2t6YldCM2dPS2RjMVZpMjAzcXVxdVRjZG9NbFlxejc0Rk95eG92MHJoZ0phMnFmODJ2S3FDRV9lZ0c1ZHB6SjU0MHNYUHlIUzZtSVNCM0VENlUxSVQyMTd6RnFNcXpMM3Z4dV9McUJOLUpfTmFIM3Rn0gHbAUFVX3lxTE1VZC1CZEhfRjRHQjY5NW5NUjcwM0hzTzR5bjhtc2UzZktOaC1KYTBocWVIaUdUNC1FRG9PQzFpeG9lWTVmNnZVSmo1cVVPdV9fZWpZZGFJeV9fUmNmVFpORVh4VnY3Y1ZuTzFSUHBLbUVpUXZ3SmNfTVozTmJhMGw0d1BvaGFLb3NiWHBqa2hUTWVkMl9UZ2R6elNLVmZ1b3RwbDRmbXY0Mkx1UHQ0c09UMTU0dEpNTXlFQ0JmQVlqdVgxdV9JZE1XVmVkaFNXZmRDN01yNWJob0xGSQ?oc=5
+
+3. Indian Stock Market: Pharma Gains 39.16% as IT Falls 16.19% - Multibagg AI
+   Source: Multibagg AI
+   Summary: Indian Stock Market: Pharma Gains 39.16% as IT Falls 16.19% Multibagg AI
+   Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOdTR2MXAtZ2lhZGxMMTQ4TXVGVjZIVENKNm1NQnZRaF9vLW9tNk81VW8xcTRRSENXTGZRbWFKay1LeUFFWFlzUldhLUQ3S21EMDdON3dvajdYTUEwQWN0Z0UwaG5pZ3BPM2JLWmtiTFl3V2l6WkxPeU0zSVl3bG4yYVc4NkRQWkZfNVlibA?oc=5
+
+4. Oswal Cables IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates - Kotak Neo
+   Source: Kotak Neo
+   Summary: Oswal Cables IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates Kotak Neo
+   Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXA0eV9WS2VIdThJenhmX09KdXlPRk5yZzI1MkwzVVd2dllzclpaaGpHeFd5VDJiXzlNVWx3WUpYT0g2SkF0VG4tNlRBRjFpbzIwVU1yc3pnU1k4UmpaNlRnLVZXVHRQYXZvaFdoMWpEN3ViR2xFa01VdWZTdmJjUU9TdFRFeV9xNEE?oc=5
+
+5. Sebi notifies tighter tenure norms for exchange MDs, interest directors - Business Standard
+   Source: Business Standard
+   Summary: Sebi notifies tighter tenure norms for exchange MDs, interest directors Business Standard
+   Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcHY4WVZmbjlGSVEzT3NjQk0wa21zY1dWUzBJT2g4NzJaN2o3VDBBVUwwU21NM1d5WmgtUHJOcGRzQmJwNG1XT0ZoOEpXTWY4Vm01bEh1NWlZWjF6TWt5Nm0wQWZ0WmtZTEcybFdHX05wVGJOOUstd3hlN3hfanVydkNvQWNfQzdNaTNMdVpZcWV1RGx5MWlPRkw2WEwwd2p3YTlQV2M3Qk8tM0thTF8ydGNoWUVfc0hCc0N1enV1ZmN1WVlqWVVITXl5VmlQS1Q4WUNN0gHYAUFVX3lxTE5aRjYtaHJ5UGxLRlI4NkVmdUFxT3JxZW41Z1IzdGJJekpVMjdKODlKQmpmWFNTZG5raUF1MTJqaldQWE9yZWJORlNVS3VlRlV2dUdGVnJRaGtqU3g2M3JoOHhMVWpOUDRVOXFzdEZBem9EenZCWTVfNUE1cmZENXFTOVZob3Y4U1NMY1ZBQTlrVGlpN09xV0tyQ1dLVXk5Tk1UWHhVeHFGQ3RqRGNpOUFuOG1JV2J5MWxRd0ttcHBKU0tzXzJMZ0lyVHZDMWx4T1JjSWpUZ211ZA?oc=5
+
+6. Sensex Surges Over 700 Points as Indian Markets End 2026 on a Positive Note - INDIA New England News
+   Source: INDIA New England News
+   Summary: Sensex Surges Over 700 Points as Indian Markets End 2026 on a Positive Note INDIA New England News
+   Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlBWcDZfTGpjclJsRV82MmdtRm5adHpuMkNkUXdZYTFTa3JkRV9jNGF0VWYtNEpLaFF1T3ktdWRkSFpEZW1vQTg1NTRpZlZIYlU2RjFPQloxUTRZd2lJWVE1TFZUYUZjX1p5OXJrRXZFZldEWmJJb0lFem5sTl9rMmZ2WGFVSTAybEIwN25ZbmdxM3Q4QlgzWmF6Nk5RUVZ6ZW53OFBrWQ?oc=5
+
+7. Trade Setup For Jan 1: Nifty Needs 25,500 Breakout To Find New Year Momentum. Analysts Flag Key Levels - NDTV Profit
+   Source: NDTV Profit
+   Summary: Trade Setup For Jan 1: Nifty Needs 25,500 Breakout To Find New Year Momentum. Analysts Flag Key Levels NDTV Profit
+   Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHJ1X3JsV0tkOUhuN29DVHVhOFJ4WXhwVHlnS2FHUWlzR1p4UzQ0MGxtVmp1X0tNRUkyVEx5N0YyVW5SQXpleFF2WEJCNG9BNm9Fano5U0tsZlpBSzZBQWdDMWJNQ283SmoycFFWNHJwMjhrcWp4c0VVWHZCT0ExVVhWbndPR2RIRlh6YWs5QXI1SzUyLU5tdm9tY0FtcU1sWWJPNlRTTVA4Z3FobGk1bV93TWhQVE9tTHRNQWpYNUF3MUN5U2FHMzhWZFpXWWhPMDI0QkxQVUPSAeABQVVfeXFMT3VqZmFoRHBzeEllckRQSUJlNTN0eEtOT1EyLVpfZWd0VkRnZHdGN1lhYzUwcV8zZ2JHMW1QN0p6VHdzSno2TE9zb0ktY0l3dXdTWXRFQUFXaVVJcS1GUGJZZlpBRmdCa0ZwdWNNUlg4dGd3TG14MkVVakhaNklNaWZFVWxkVWxZczJMTm1mcUM4MUc1ZUZ2cENmVVZMZEg1d1l0OTVIaTF4VU9FdW05eEk0UmJnalB2VGsyN3FIUnhPSzdpclhZTXFjUDM4aW5ySC14S3J2NUkyYktaZlJlVVY?oc=5
+
+8. D-Street's double-edged 2026: Equity market bruises, record IPO fundraising - Business Standard
+   Source: Business Standard
+   Summary: D-Street's double-edged 2026: Equity market bruises, record IPO fundraising Business Standard
+   Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTDYyY2RRNlJfVVREaUtFZmJzN1FKX21XZDhjWUw0RjFuMkx2ZFVtUWZKSHFGTkVxWU95bTZuUC1NNk1WdGhyNGY0czZBdWREWE9ta3hPZU9YQlBleUUzSzRhdnFPWU96WFQ0Tjh5X0RQNW8zYl9uTHJUdUFlSmtaNEo3UEZaTHJ3Nl9GNnlNVC1IOEZEN3RoUlphQUZ4ZUQzWmpBc2JzQnBrVGJTUWdKN0VrLURDTFcwVUdNOE9iSkE1djQ2ZmR5YmVsaXdXay1CWUJvMTRFQdIB3AFBVV95cUxQRHFZY0VSM0pDaXRLT3BKUTU2RFZlWms0bjl2SXhLVVdYQ0lLc21HUTh4RkY3cmp4N3hBZUVyR1QzMWd4YmRtN0Q2dHl4TkhBSWctenVlT1VOWERkcktZQl8yUVRYMjVQWHpGTlI0amdKUHNXdk9qR2o4bVY3QjlLSXhXX1plZExCU01JSlFBS2VvRkQ0elpHN2RleEFaeGptUXhtYkVDUk91VjNXc0g1Qi1ENThrYkVSNFlMOGsxQkJ2cGRFaEl6VWFicUlNVk1rLU8tRnRyS0tLcjlm?oc=5
+
+9. Ahead of Market: 10 things that will decide stock market action on Friday - The Economic Times
+   Source: The Economic Times
+   Summary: Ahead of Market: 10 things that will decide stock market action on Friday The Economic Times
+   Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT0U5Q0ttT0FSdDV2OHUtM2EyUlhIcV9WdUZhQjBWejRETEZMVDBvbXYzemlnYTNzal9VZzJoMEVzVEllRUplZktHWGk3SmZYakpwUmR0UkFDUlRMb09NaE5RelZNaWtYTXVhVUlvVEVGd0lOS2E4VmFKSU5tVC00MnRoMkNjSkRrNkVtXzgzNGd6bmJrb2MzanBzTGtidjVlU2cwS0dFVXFrQXFCTWM3QXg1cjI5SzZzamtNMGdXenNPRUl6cTNHZzZLUVZHakVXaTdPSlkyZWcxU0R0QWtR0gHkAUFVX3lxTE02Vkgya3dVZjVob0Q2RWlBOHNEejQtYm9sTUxsV05nczhaQUVxNHVyMDRsV3pqQjJaUHQwc29jWHdiNGpUZG5YdVBiN2hMb0dvd052cHJpNUR2VnNKdTN2cGRFcG1ySFhRM1dYU192d3M5alRROGprMFZlaDRTQVFyRXduYXdTM1kwaTJ2MkVQcWZ4eDlaelNwQ2MxUm9Vb0lPMGhaTDhqdEcxb19PRWlsdWM5RV95Y3FKSTZnTTBVTzg1WDEwS19zdlY0Q1ZtOUtwY1FJWE83WTdUVlBhZWw1S0FKUA?oc=5
+
+10. NSE Nifty 50 Ends 2026 Down 3.14%, First Loss Since 2015 - Multibagg AI
+   Source: Multibagg AI
+   Summary: NSE Nifty 50 Ends 2026 Down 3.14%, First Loss Since 2015 Multibagg AI
+   Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxOdk13YU5FWHNVcnpUdGxodTVDYzR0M1oxenQtMGlGeEZqaGhVTm1PZF83WktsNUVPd2xEdV90Q3FxcUQ5WGVSaXdJUmlKVEN3R21pZjBiMDI0QUNmelVRWmE1TWwyakgwbnBlaC0zTzhDUnVxUVBzZ24zZzZGQ3JHR1RLWQ?oc=5
+
+Auto-generated by your Indian stock market AI agent.
